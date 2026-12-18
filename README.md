@@ -1,130 +1,106 @@
 # 👋 Hi, I'm Godwin Mat-ao
 
-### Custom Software Engineering Analyst (DevOps Support) | AWS Certified Cloud Practitioner
+### Custom Software Engineering Analyst | DevOps Support | AWS Certified Cloud Practitioner
 
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/DevOps-Engineering-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/CI%2FCD-Automation-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
-
-I'm a technology professional working in **Custom Software Engineering and DevOps Support at Accenture**, with a strong interest in cloud infrastructure, automation, continuous integration and continuous delivery, and modern software engineering practices.
-
-As an AWS Certified Cloud Practitioner, I continue to expand my knowledge of cloud computing, DevOps technologies, and software development while exploring ways to improve deployment workflows, infrastructure reliability, and operational efficiency.
-
-I believe in continuous learning, practical problem-solving, and building technology solutions that make a difference.
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/godwin-mat-ao-1b421925b/](https://www.linkedin.com/in/godwin-mat-ao-1b421925b/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Focus-DevOps%20%7C%20Cloud%20%7C%20AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Focus-DevOps%20%7C%20Cloud%20%7C%20AI-8A2BE2?style=for-the-badge)" />
+\</p>
 
 ---
 
-## 🚀 Professional Focus
+## 🚀 About Me
 
-- ☁️ **Cloud Computing:** AWS and cloud infrastructure fundamentals.
-- ⚙️ **DevOps:** Development and operations support.
-- 🔄 **CI/CD:** Jenkins, GitHub Actions, and automation workflows.
-- 🐳 **Containerization:** Docker and modern application environments.
-- 🖥️ **Infrastructure:** Linux, server environments, and hosting technologies.
-- 🔧 **Software Engineering:** Application development and deployment.
-- 📚 **Continuous Learning:** Expanding my knowledge of cloud and DevOps engineering.
+I'm a technology professional working in **Custom Software Engineering and DevOps Support**, with an interest in building reliable, scalable, and automated software delivery solutions.
 
----
+My technical interests and learning journey revolve around:
 
-## 🏅 Certification
+- ☁️ **Cloud Computing:** AWS cloud fundamentals and infrastructure.
+- ⚙️ **DevOps:** CI/CD pipelines, Jenkins, and development automation.
+- 🤖 **Artificial Intelligence:** Generative AI, Agentic AI, and AI-assisted development.
+- 💻 **Software Development:** Java, Dart, and Flutter development.
+- 🔧 **Automation:** Improving development workflows through automation and modern engineering practices.
 
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
-</p>
+I continuously explore technologies that help improve software quality, deployment efficiency, and developer productivity.
 
-**AWS Certified Cloud Practitioner**
+## 🛠️ Technical Skills & Technologies
 
-Credential focused on foundational knowledge of AWS Cloud concepts, services, security, architecture, and pricing.
+### Cloud & DevOps
 
----
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge\&logo=jenkins\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CI%2FCD-2496ED?style=for-the-badge&logo=githubactions&logoColor=white](https://img.shields.io/badge/CI%2FCD-2496ED?style=for-the-badge\&logo=githubactions\&logoColor=white)" />
+\</p>
 
-## 💻 Technical Skills
+### Programming & Development
 
-### ☁️ Cloud Platforms
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)" />
+\</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Amazon%20Web%20Services-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />
-</p>
+### Artificial Intelligence
 
-### ⚙️ DevOps & Automation
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Agentic_AI-6C3483?style=for-the-badge](https://img.shields.io/badge/Agentic_AI-6C3483?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)" />
+\</p>
 
-<p>
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+## 🏆 Certifications & Professional Learning
 
-### 🖥️ Programming & Web Development
+My certifications reflect my continuous learning in cloud computing, AI, software engineering, and programming.
 
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-</p>
+| Certification                                                          | Issuing Organization | Year |
+| ---------------------------------------------------------------------- | -------------------- | ---- |
+| Claude Code in Action                                                  | Anthropic            | 2026 |
+| AWS AI Practitioner Challenge                                          | Udacity              | 2026 |
+| AWS Certified Cloud Practitioner                                       | Amazon Web Services  | 2026 |
+| Reinvention with Agentic AI                                            | Accenture            | 2025 |
+| Java Certified Foundations Associate: Java Methods                     | Skillsoft            | 2024 |
+| Java Certified Foundations Associate: Java Concepts & Features         | Skillsoft            | 2024 |
+| Generative AI                                                          | Accenture            | 2024 |
+| Software Development                                                   | Accenture            | 2024 |
+| Flutter Development: Using Variables, Collections, & Functions in Dart | Skillsoft            | 2024 |
+| Flutter Development: Using Classes & Objects in Dart                   | Skillsoft            | 2024 |
 
-### 🧰 Frameworks & Technologies
+## 🎯 Current Focus
 
-<p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache-D42029?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-</p>
+I'm continuously developing my knowledge and practical skills in:
 
----
+- Building and improving CI/CD workflows.
+- Exploring AWS cloud services and cloud architecture.
+- Learning advanced DevOps and automation practices.
+- Applying Generative AI and Agentic AI to software development.
+- Exploring AI-assisted coding with Claude Code.
+- Strengthening software engineering fundamentals.
 
-## 📊 GitHub Analytics
+## 📊 GitHub Statistics
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=akoadwin&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akoadwin&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+\<p align="center">
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)" />
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=akoadwin&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
 
----
+## 🤝 Let's Connect
 
-## 📈 Contribution Activity
+I'm always interested in connecting with fellow developers, cloud enthusiasts, DevOps engineers, and technology professionals.
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akoadwin&theme=tokyo-night&hide_border=true" alt="Contribution Activity" />
-</p>
+Whether it's discussing cloud technologies, software engineering, CI/CD automation, or AI-driven development, let's connect and share knowledge.
 
----
-
-## 🌐 Let's Connect
-
-I'm always open to connecting with technology professionals, cloud enthusiasts, software engineers, and DevOps practitioners.
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/godwin-mat-ao-1b421925b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.facebook.com/useradwin/">
-    <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
-  </a>
-  <a href="https://github.com/akoadwin">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+\<p align="left">   \<a href="[https://www.linkedin.com/in/godwin-mat-ao-1b421925b/](https://www.linkedin.com/in/godwin-mat-ao-1b421925b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Godwin%20Mat--ao-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Godwin%20Mat--ao-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
 
 ---
 
-<p align="center">
-  <i>"Automate the repetitive. Improve the process. Build for the future."</i>
-</p>
-
-<p align="center">
-  <b>Thanks for visiting my GitHub profile!</b>
-</p>
+\<p align="center">
+&#x20; \<i>"Building, automating, learning, and continuously improving."\</i>
+\</p>
